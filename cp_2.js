@@ -45,3 +45,5 @@ function handleError(error) {
     const productContainer = document.getElementById('product-container');
     productContainer.innerHTML = `<p class="error">Error fetching products: ${error.message}</p>`;
 }
+
+fetchProductsAsync();
