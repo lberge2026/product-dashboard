@@ -1,0 +1,1 @@
+This is a product dashboard that displays furniture products for sale with uploaded images and prices displayed. Each item for sale has a description and users are able to flter through the products with various filter types including product type and price.
